@@ -1,0 +1,7 @@
+interface:
+  display_name: "Project Wrap-Up"
+  short_description: "Handle project wrap-up with release routing."
+  default_prompt: "Use $project-wrap-up when the user asks for 收尾 or final wrap-up work on a project."
+
+policy:
+  allow_implicit_invocation: true
